@@ -23,6 +23,9 @@ Permite registrar usuarios, consultar catálogos de libros, gestionar carritos d
 
 ## 2. Arquitectura del Sistema
 
+<img width="1257" height="824" alt="image" src="https://github.com/user-attachments/assets/b47e252e-0953-44eb-bf85-03c79926dda4" />
+
+
 ### Microservicios Principales
 
 | Servicio             | Puerto | Tecnología | Función Principal             |
