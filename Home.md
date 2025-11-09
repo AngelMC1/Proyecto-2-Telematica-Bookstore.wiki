@@ -312,4 +312,7 @@ Proyecto desarrollado como parte del curso **Tópicos de Telemática - EAFIT 202
 - Jose David Cardenas  
 - Samuel Lenis  
 
+**Video:**  
+https://youtu.be/kx7Lrh4JJ2U
+
 
